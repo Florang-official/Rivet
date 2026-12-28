@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/janek_keluc/rivet/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,5 @@
+#include <io>
+fn main() {
+    io::print("Hello from Rivet bootloader!")
+    io::print("This is a simple bootloader written in Rivet.")
+}

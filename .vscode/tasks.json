@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Rivet: Build Linux",
+      "type": "process",
+      "command": "${workspaceFolder}/build/rivet",
+      "args": [
+        "--target", "linux",
+        "${file}",
+        "${workspaceFolder}/rivet-out/${fileBasenameNoExtension}-linux"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "Rivet: Build Windows",
+      "type": "process",
+      "command": "${workspaceFolder}/build/rivet",
+      "args": [
+        "--target", "windows",
+        "${file}",
+        "${workspaceFolder}/rivet-out/${fileBasenameNoExtension}-windows"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Rivet: Build Bootloader",
+      "type": "process",
+      "command": "${workspaceFolder}/build/rivet",
+      "args": [
+        "--target", "bootloader",
+        "${file}",
+        "${workspaceFolder}/rivet-out/${fileBasenameNoExtension}-boot"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": []
+    }
+  ]
+}

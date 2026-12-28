@@ -1,0 +1,30 @@
+Start testing: Dec 27 16:08 CET
+----------------------------------------------------------
+1/1 Testing: rivet_targets
+1/1 Test: rivet_targets
+Command: "/usr/bin/python3" "/home/janek_keluc/rivet/tests/test_targets.py" "/home/janek_keluc/rivet/build/rivet" "/home/janek_keluc/rivet/examples/hello.rv"
+Directory: /home/janek_keluc/rivet/build
+"rivet_targets" start time: Dec 27 16:08 CET
+Output:
+----------------------------------------------------------
+Rivet warning: line 5: inferred type int for 'bonus'; add ': int' to make the type explicit
+Rivet: generating Linux x86-64 program
+  nasm -f elf64 '/tmp/rivet-test-7w94ufpg/hello-linux.asm' -o '/tmp/rivet-test-7w94ufpg/hello-linux.o'
+  ld '/tmp/rivet-test-7w94ufpg/hello-linux.o' -o '/tmp/rivet-test-7w94ufpg/hello-linux'
+Built: /tmp/rivet-test-7w94ufpg/hello-linux
+Rivet warning: line 5: inferred type int for 'bonus'; add ': int' to make the type explicit
+Rivet: generating Windows x86-64 program
+  nasm -f win64 '/tmp/rivet-test-7w94ufpg/hello-windows.exe.asm' -o '/tmp/rivet-test-7w94ufpg/hello-windows.exe.obj'
+  x86_64-w64-mingw32-g++ '/tmp/rivet-test-7w94ufpg/hello-windows.exe.obj' -o '/tmp/rivet-test-7w94ufpg/hello-windows.exe'
+Built: /tmp/rivet-test-7w94ufpg/hello-windows.exe
+Linux x86-64: OK (program vypsal 52)
+Windows x86-64: OK (platný PE32+ soubor)
+<end of output>
+Test time =   0.14 sec
+----------------------------------------------------------
+Test Passed.
+"rivet_targets" end time: Dec 27 16:08 CET
+"rivet_targets" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Dec 27 16:08 CET

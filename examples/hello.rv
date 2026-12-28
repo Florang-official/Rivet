@@ -1,0 +1,8 @@
+#include <io>
+
+fn main() {
+    let score: int = 10
+    let bonus = 6 * 7
+    score = score + bonus
+    io::print(score)
+}
