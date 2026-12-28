@@ -1,1 +1,0 @@
-/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/rivet.dir/link.d CMakeFiles/rivet.dir/src/main.cpp.o -o rivet

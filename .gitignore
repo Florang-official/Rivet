@@ -1,0 +1,4 @@
+.vscode
+build
+boot-test.img
+boot-test.img.asm
